@@ -114,7 +114,7 @@ jobs:
           compression-level: 0
 
   ndless:
-    name: Ndless / packaged SDK
+    name: Ndless Installer / packaged SDK
     needs: package
     runs-on: ubuntu-24.04
     steps:
@@ -249,7 +249,7 @@ jobs:
           done
 
           {
-            echo "Unstable SDK packages and Ndless built from $GH_REPO@$GITHUB_SHA."
+            echo "Unstable SDK packages and Ndless installer built from $GH_REPO@$GITHUB_SHA."
             echo
             echo "This prerelease is updated automatically after successful default-branch builds."
             echo
